@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/shurcooL/githubv4 v0.0.0-20201206200315-234843c633fa
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 )
 
 require (
